@@ -1,0 +1,44 @@
+id_pesanan,id_item,periode,tanggal_nota,id_produk,nama_item,jenis_item,warna,rincian_varian_pcs,jumlah_pcs,harga_satuan_rp,subtotal_rp,penyedia_bahan
+PS001,PS001-01,2026-11,,,Bordir,Bordir,,,200,2500,500000,
+PS002,PS002-01,2026-11,,PR001,Celana Carpenter,Produksi,,,16,75000,1200000,Pelanggan
+PS002,PS002-02,2026-11,,PR002,Celana Pendek Bergaris,Produksi,,,20,75000,1500000,Pelanggan
+PS002,PS002-03,2026-11,,PR003,Celana Bordir Twill,Stok,,,6,104000,624000,
+PS002,PS002-04,2026-11,,PR004,Celana Jeans Wash Denim,Stok,,,6,125000,750000,
+PS002,PS002-05,2026-11,,PR005,Celana Jorts Korduroi,Produksi,,,22,75000,1650000,Pelanggan
+PS002,PS002-06,2026-11,,PR006,Celana Jorts Fleece,Stok,,,9,100000,900000,
+PS002,PS002-07,2026-11,,,Bordir twill,Bordir,,,9,20000,180000,
+PS003,PS003-01,2026-03,13/03/2026,PR007,Celana Boardshort Kargo Twill,Produksi,,,303,139000,42117000,
+PS004,PS004-01,2026-11,,PR030,Jaket Hoodie,Produksi,,,31,130000,4030000,
+PS005,PS005-01,2026-11,02/11/2026,PR009,Jaket Windbreaker,Produksi,Hitam,,7,120000,840000,
+PS005,PS005-02,2026-11,02/11/2026,PR009,Jaket Windbreaker,Produksi,Merah,,7,120000,840000,
+PS005,PS005-03,2026-11,02/11/2026,PR009,Jaket Windbreaker,Produksi,Kuning,,7,120000,840000,
+PS005,PS005-04,2026-11,02/11/2026,PR009,Jaket Windbreaker,Produksi,Abu muda,,7,120000,840000,
+PS005,PS005-05,2026-11,02/11/2026,PR009,Jaket Windbreaker,Produksi,Hijau,,7,120000,840000,
+PS006,PS006-01,2026-09,,PR009,Jaket Windbreaker,Produksi,,,30,130000,3900000,
+PS007,PS007-01,2026-11,19/11/2026,PR010,Celana Boardshort Kargo,Produksi,Hitam,,51,95000,4845000,Pelanggan
+PS007,PS007-02,2026-11,19/11/2026,PR010,Celana Boardshort Kargo,Produksi,Abu,,50,95000,4750000,Pelanggan
+PS007,PS007-03,2026-11,19/11/2026,PR010,Celana Boardshort Kargo,Produksi,Army,,49,95000,4655000,Pelanggan
+PS007,PS007-04,2026-11,x`,PR011,Celana Boardshort,Produksi,Hitam,,50,95000,4750000,Pelanggan
+PS008,PS008-01,2026-09,,PR012,Celana Cutbray Tali Samping,Produksi,,,10,90000,900000,Pelanggan
+PS008,PS008-02,2026-09,,PR013,Celana Cutbray Bersabuk,Produksi,,,13,90000,1170000,Pelanggan
+PS008,PS008-03,2026-09,,PR014,Celana Cutbray Tali Depan,Produksi,,,13,90000,1170000,Pelanggan
+PS009,PS009-01,2026-09,,PR015,Celana Jeans Benang Putih Denim,Produksi,,,21,75000,1575000,Pelanggan
+PS009,PS009-02,2026-09,,PR016,Celana Boardshort Twill,Produksi,Army + hitam,,33,95000,3135000,Pelanggan
+PS009,PS009-03,2026-09,,PR017,Kemeja Lengan Pendek,Produksi,,,34,85000,2890000,Pelanggan
+PS009,PS009-04,2026-09,,PR018,Celana Klasik Terry,Produksi,,,10,100000,1000000,
+PS009,PS009-05,2026-09,,,Bordir pinggir kotak,Bordir,,,13,4000,52000,
+PS009,PS009-06,2026-09,,,Bordir laba-laba,Bordir,,,21,15000,315000,
+PS010,PS010-01,2026-10,,PR019,Jaket Denim Berkerah,Produksi,Merah,"L (11), XL (10)",21,130000,2730000,
+PS011,PS011-01,2026-07,07/07/2026,PR020,Celana Pendek Lapis Jaring,Ongkos proses,,"Oranye (12), abu (12), navy (12), hitam (12)",48,75000,3600000,Pelanggan
+PS011,PS011-02,2026-07,07/07/2026,PR011,Celana Boardshort,Produksi,,"Hitam (8), army (12), oranye (12)",32,95000,3040000,Pelanggan
+PS011,PS011-03,2026-07,07/07/2026,PR011,Celana Boardshort,Ongkos proses,Oranye,,6,50000,300000,Pelanggan
+PS011,PS011-04,2026-07,07/07/2026,PR022,Celana Boardshort Kargo Nylon,Stok,Hitam,,10,90000,900000,
+PS011,PS011-05,2026-07,07/07/2026,,Bordir,Bordir,,,96,5000,480000,
+PS012,PS012-01,2026-03,14/03/2026,PR023,Kemeja Lengan Pendek Drill,Produksi,,,20,135000,2700000,
+PS013,PS013-01,2026-05,,PR024,Jaket Fleece Klasik,Produksi,,,40,164000,6560000,
+PS013,PS013-02,2026-05,,PR024,Jaket Fleece Klasik,Produksi,,,40,164000,6560000,
+PS013,PS013-03,2026-05,,PR024,Jaket Fleece Klasik,Produksi,,,40,164000,6560000,
+PS013,PS013-04,2026-05,,PR025,Jaket Fleece Ritsleting,Produksi,,,40,173000,6920000,
+PS013,PS013-05,2026-05,,PR025,Jaket Fleece Ritsleting,Produksi,,,40,173000,6920000,
+PS013,PS013-06,2026-05,,PR026,Jaket Fleece Kerah Tinggi,Produksi,,,40,173000,6920000,
+PS013,PS013-07,2026-05,,PR026,Jaket Fleece Kerah Tinggi,Produksi,,,40,173000,6920000,

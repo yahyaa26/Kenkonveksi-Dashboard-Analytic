@@ -1,0 +1,37 @@
+id_aturan,id_produk,nama_komponen,jenis_layanan,penyedia_bahan,min_pcs,max_pcs,tarif_min_rp,tarif_maks_rp,satuan,status_aturan,keterangan
+RL001,GLOBAL,Jasa Bordir (per pcs),jasa_bordir,semua,1,99999,15000,15000,pcs,terkunci,Kalikan dengan jumlah pcs yang dibordir.
+RL002,GLOBAL,Pembuatan File Bordir (1–100 pcs),file_bordir,semua,1,100,35000,35000,desain,terkunci,Kalikan dengan jumlah desain berbeda untuk total pesanan hingga 100 pcs.
+RL003,GLOBAL,Pembuatan File Bordir (>100 pcs),file_bordir,semua,101,99999,0,0,desain,terkunci,Biaya pembuatan file desain gratis untuk total pesanan mulai 101 pcs.
+RL004,PR001,Celana Carpenter – Canvas,produksi,pelanggan,12,99999,75000,75000,pcs,terkunci,Acuan produksi 16 pcs dengan bahan pelanggan.
+RL005,PR002,Celana Pendek Bergaris – Dryfit,produksi,pelanggan,12,99999,75000,75000,pcs,terkunci,Acuan produksi 20 pcs dengan bahan pelanggan.
+RL006,PR003,Celana Boardshort Bersabuk – Twill,stok,konveksi,1,99999,104000,104000,pcs,terkunci,Harga produk jadi saat stok tersedia.
+RL007,PR004,Celana Jeans Wash – Denim,stok,konveksi,1,99999,125000,125000,pcs,terkunci,Harga produk jadi saat stok tersedia.
+RL008,PR005,Celana Jorts – Corduroy,produksi,pelanggan,12,99999,75000,75000,pcs,terkunci,Acuan produksi 22 pcs dengan bahan pelanggan.
+RL009,PR006,Celana Jorts – Fleece,stok,konveksi,1,99999,100000,100000,pcs,perlu_konfirmasi,Acuan stok 9 pcs. Konfirmasi bahan karena nota menyebut Twill dan katalog mencantumkan Fleece.
+RL010,PR007,Celana Boardshort Kargo – Twill,produksi,konveksi,12,99999,139000,139000,pcs,perlu_konfirmasi,Acuan produksi 303 pcs. Konfirmasi bahan karena nota menyebut Terry dan katalog mencantumkan Twill.
+RL011,PR010,Celana Boardshort Kargo – Canvas,produksi,pelanggan,12,99999,95000,95000,pcs,terkunci,Acuan produksi 150 pcs dengan bahan pelanggan.
+RL012,PR011,Celana Boardshort – Microfiber (Produksi),produksi,pelanggan,12,99999,95000,95000,pcs,terkunci,"Acuan dua pesanan produksi, masing-masing 32 pcs dan 50 pcs, dengan bahan pelanggan."
+RL013,PR011,Celana Boardshort – Microfiber (Ongkos Proses),ongkos_proses,pelanggan,12,99999,50000,50000,pcs,terkunci,Ongkos jahit atau proses parsial. Acuan historis 6 pcs.
+RL014,PR012,Celana Cutbray Tali Samping – Denim Spandex,produksi,pelanggan,12,99999,90000,90000,pcs,terkunci,Acuan produksi dengan bahan pelanggan.
+RL015,PR013,Celana Cutbray Bersabuk – Stretch Denim,produksi,pelanggan,12,99999,90000,90000,pcs,terkunci,Acuan produksi 13 pcs dengan bahan pelanggan.
+RL016,PR014,Celana Cutbray Tali Depan – Stretch Denim,produksi,pelanggan,12,99999,90000,90000,pcs,terkunci,Acuan produksi 13 pcs dengan bahan pelanggan.
+RL017,PR015,Celana Jeans Benang Putih – Denim,produksi,pelanggan,12,99999,75000,75000,pcs,terkunci,Acuan produksi 21 pcs dengan bahan pelanggan.
+RL018,PR016,Celana Boardshort – Twill,produksi,pelanggan,12,99999,95000,95000,pcs,terkunci,Acuan produksi 33 pcs dengan bahan pelanggan.
+RL019,PR018,Celana Klasik – Terry,produksi,konveksi,12,99999,100000,100000,pcs,terkunci,Acuan produksi 10 pcs. Penyedia bahan konveksi merupakan asumsi.
+RL020,PR020,Celana Pendek Lapis Jaring – Dryfit,ongkos_proses,pelanggan,12,99999,75000,75000,pcs,terkunci,Acuan ongkos proses 48 pcs dengan bahan pelanggan.
+RL021,PR022,Celana Boardshort Kargo – Nylon,stok,konveksi,1,99999,90000,90000,pcs,perlu_konfirmasi,Acuan stok 10 pcs. Konfirmasi bahan karena nota menyebut Terry dan katalog mencantumkan Nylon.
+RL022,PR033,Celana Chinos – Twill (Bahan Pelanggan),produksi,pelanggan,12,99999,75000,95000,pcs,estimasi_faq,Kisaran umum dari FAQ untuk produksi celana dengan kain pelanggan.
+RL023,PR009,Jaket Windbreaker – Parachute,produksi,tidak_tercatat,12,99999,130000,130000,pcs,estimasi_simulasi,"Gunakan Rp130.000/pcs untuk simulasi, sesuai nota 30 pcs. Nota 35 pcs mencatat Rp120.000/pcs. Harga akhir dikonfirmasi owner."
+RL025,PR019,Jaket Berkerah – Denim,produksi,konveksi,12,99999,130000,130000,pcs,terkunci,Acuan produksi 21 pcs dengan bahan konveksi.
+RL026,PR024,Jaket Klasik – Fleece,produksi,konveksi,12,99999,164000,164000,pcs,terkunci,Acuan produksi 120 pcs dalam satu pesanan.
+RL027,PR025,Jaket Hoodie Ritsleting – Fleece,produksi,konveksi,12,99999,173000,173000,pcs,terkunci,Acuan produksi 80 pcs dengan bahan konveksi.
+RL028,PR026,Jaket Kerah Tinggi – Fleece,produksi,konveksi,12,99999,173000,173000,pcs,terkunci,Acuan produksi 80 pcs dengan bahan konveksi.
+RL029,PR030,Jaket Hoodie – Fleece,produksi,konveksi,12,99999,130000,130000,pcs,terkunci,Acuan produksi 31 pcs pada item nota PS004-01.
+RL030,PR017,Kemeja Lengan Pendek – Cotton Poplin (Bahan Konveksi),produksi,konveksi,12,99999,100000,110000,pcs,terkunci,Tarif simulasi termasuk bahan dari konveksi.
+RL031,PR017,Kemeja Lengan Pendek – Cotton Poplin (Bahan Pelanggan),produksi,pelanggan,12,99999,85000,85000,pcs,terkunci,Ongkos produksi saat kain disediakan pelanggan. Acuan 34 pcs.
+RL032,PR023,Kemeja Lengan Pendek – Drill (Bahan Konveksi),produksi,konveksi,12,99999,100000,110000,pcs,terkunci,Tarif simulasi dengan bahan Drill dari konveksi.
+RL033,PR023,Kemeja Lengan Pendek – Drill (Bahan Pelanggan),produksi,pelanggan,12,99999,135000,135000,pcs,perlu_konfirmasi,Nota 20 pcs mencatat Rp135.000/pcs. Konfirmasi apakah harga tersebut sudah termasuk bahan.
+RL034,PR027,Kemeja Lengan Panjang – American Drill,produksi,konveksi,12,99999,130000,135000,pcs,terkunci,Tarif simulasi kemeja lengan panjang dengan bahan konveksi.
+RL035,PR028,Kemeja Summer – Linen,produksi,konveksi,12,99999,150000,175000,pcs,estimasi_pasar,Acuan eceran kemeja linen pendek Houseofcuff Rp150.000 dan Yobebee Rp150.000–175.000. Dipakai sebagai proksi untuk pesanan custom; komposisi linen dapat berbeda.
+RL036,PR029,Kemeja PDH – American Drill,produksi,konveksi,12,99999,100000,110000,pcs,estimasi_pasar,"Paket American Drill minimum 12 pcs: Sarjana Rp115.000 dan Starline Rp125.000, termasuk bordir. Untuk simulasi polos dikurangi asumsi Rp15.000/pcs sesuai jasa bordir KenKonveksi."
+RL037,PR031,Kemeja Seragam Hotel – American Drill,produksi,konveksi,12,99999,135000,150000,pcs,estimasi_pasar,Penawaran Hans Collection untuk Amaroossa Hotels: atasan American Drill Rp135.000 lengan pendek dan Rp150.000 lengan panjang. Asumsi simulasi: bordir pesanan dihitung terpisah.
